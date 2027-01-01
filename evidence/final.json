@@ -1,0 +1,84 @@
+{
+  "blend_sha256": "3530df88f51ad6a8d5e2db011b26322d0b370e2842c90a54779d032e0697b1be",
+  "blender": "5.3.1",
+  "engine": "CYCLES",
+  "samples": 32,
+  "size": [
+    3840,
+    2400
+  ],
+  "images": {
+    "hero": {
+      "camera": "CAM_01_Hero",
+      "location": [
+        0.4400000274181366,
+        -0.7870000600814819,
+        0.6240000128746033
+      ],
+      "rotation": [
+        1.0186920166015625,
+        -1.6162553961862614e-08,
+        0.41025596857070923
+      ],
+      "width_m": 0.6740000247955322,
+      "isolated_robot": false,
+      "floor_removed": false,
+      "seconds": 27.65,
+      "sha256": "46ef1e4100e6e51282f56fac89d0e84fe36e9e0b55c3840b1e86c1db1d968abf"
+    },
+    "top": {
+      "camera": "CAM_02_Top",
+      "location": [
+        0.0,
+        0.0,
+        0.9000000357627869
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "width_m": 0.6159999966621399,
+      "isolated_robot": true,
+      "floor_removed": false,
+      "seconds": 27.68,
+      "sha256": "4b6adb380459b2490d31615512632b390f51851ca4abc6d5c909ecb50f493007"
+    },
+    "underside": {
+      "camera": "CAM_03_Underside",
+      "location": [
+        0.10000000149011612,
+        -0.20900000631809235,
+        -0.9300000667572021
+      ],
+      "rotation": [
+        2.9085865020751953,
+        -8.591501909904764e-08,
+        0.46165570616722107
+      ],
+      "width_m": 0.6449999809265137,
+      "isolated_robot": true,
+      "floor_removed": true,
+      "seconds": 27.58,
+      "sha256": "b03396eef8d83be89ef588cb377928a240077004ed14082f7d03d0204e9257fc"
+    },
+    "detail": {
+      "camera": "CAM_04_Detail",
+      "location": [
+        0.12800000607967377,
+        -0.20500001311302185,
+        0.1850000023841858
+      ],
+      "rotation": [
+        1.2666337490081787,
+        -6.400988183941081e-09,
+        0.4987502098083496
+      ],
+      "width_m": 0.12600000202655792,
+      "isolated_robot": true,
+      "floor_removed": false,
+      "seconds": 36.47,
+      "sha256": "66e030c7a48f488e256004a81e9973ad8cd409a22346a0dcd1af58feb5aaca46"
+    }
+  }
+}

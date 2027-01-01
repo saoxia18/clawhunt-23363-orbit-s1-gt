@@ -1,0 +1,18 @@
+{
+  "matches": {
+    "geometry_digest": true,
+    "objects": true,
+    "physical_parts": true,
+    "triangles": true,
+    "modifiers": true,
+    "materials": true,
+    "mesh_errors": true,
+    "loose": true,
+    "penetrations_over_003mm": true,
+    "robot_connected": true,
+    "dock_connected": true
+  },
+  "original": "3530df88f51ad6a8d5e2db011b26322d0b370e2842c90a54779d032e0697b1be",
+  "rebuild": "89135f67585b9373a18333902a262c7ecb58a8ce97705d980a1b86fa87fa9784",
+  "digest": "15e464733297ea9a700af598f093c68948f9481c1fbf9de6f9168be26a8fc750"
+}

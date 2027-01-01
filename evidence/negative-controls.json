@@ -1,0 +1,38 @@
+{
+  "delete_window": [
+    "independent_meshes"
+  ],
+  "tiny_housing": [
+    "coaxial_seats",
+    "annular_clearance"
+  ],
+  "no_bevel": [
+    "parent_and_bevel",
+    "closed_and_effective"
+  ],
+  "cap_lift": [
+    "envelope",
+    "coaxial_seats"
+  ],
+  "glass_name_only": [
+    "optical_shader"
+  ],
+  "detached": [
+    "parent_and_bevel",
+    "envelope",
+    "coaxial_seats",
+    "annular_clearance",
+    "framing",
+    "visibility"
+  ],
+  "assembly_floats": [
+    "deck_seat"
+  ],
+  "wrong_camera": [
+    "framing",
+    "visibility"
+  ],
+  "wrong_picture": [
+    "fresh_render_matches"
+  ]
+}

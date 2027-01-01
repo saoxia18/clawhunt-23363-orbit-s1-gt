@@ -1,0 +1,444 @@
+{
+  "blend_sha256": "3530df88f51ad6a8d5e2db011b26322d0b370e2842c90a54779d032e0697b1be",
+  "blender": "5.3.1",
+  "engine": "CYCLES",
+  "samples": 6,
+  "size": [
+    900,
+    720
+  ],
+  "images": {
+    "orbit-01": {
+      "camera": "CAM_01_Hero",
+      "location": [
+        0.06300000101327896,
+        -0.9133700728416443,
+        0.2789510488510132
+      ],
+      "rotation": [
+        1.343903660774231,
+        -0.0,
+        0.0
+      ],
+      "width_m": 0.6899999976158142,
+      "isolated_robot": false,
+      "floor_removed": false,
+      "seconds": 13.51,
+      "sha256": "393838e024ff8e1cdd954415bc9c6a632a1a9c54de7b10c0e2e0ccd96e4a1eef"
+    },
+    "orbit-02": {
+      "camera": "CAM_01_Hero",
+      "location": [
+        0.6492181420326233,
+        -0.52521812915802,
+        0.6131929159164429
+      ],
+      "rotation": [
+        0.9773845076560974,
+        -5.5360818151939384e-08,
+        0.7853983044624329
+      ],
+      "width_m": 0.7149999737739563,
+      "isolated_robot": false,
+      "floor_removed": false,
+      "seconds": 2.35,
+      "sha256": "ec582637cfb3d2b46246c0f056d28c8d9662f05e7b18f6606b4a5838f0fc14b5"
+    },
+    "orbit-03": {
+      "camera": "CAM_01_Hero",
+      "location": [
+        1.0373700857162476,
+        0.06100000441074371,
+        0.2789510488510132
+      ],
+      "rotation": [
+        1.3439037799835205,
+        3.298446316080117e-08,
+        1.5707964897155762
+      ],
+      "width_m": 0.6899999976158142,
+      "isolated_robot": false,
+      "floor_removed": false,
+      "seconds": 1.98,
+      "sha256": "4e5482452c24de349face9d1173c0fd39dd915646f368caa1f29d82dee33afc2"
+    },
+    "orbit-04": {
+      "camera": "CAM_01_Hero",
+      "location": [
+        0.6492181420326233,
+        0.6472181081771851,
+        0.6131929159164429
+      ],
+      "rotation": [
+        0.9773846864700317,
+        -7.055425754742828e-08,
+        2.3561947345733643
+      ],
+      "width_m": 0.7149999737739563,
+      "isolated_robot": false,
+      "floor_removed": false,
+      "seconds": 2.14,
+      "sha256": "362a5915ef2c8a536422bc6308e32fc2a82a66c76ebfd5bd8c51525587a45d63"
+    },
+    "orbit-05": {
+      "camera": "CAM_01_Hero",
+      "location": [
+        0.06300000101327896,
+        1.035370111465454,
+        0.2789510488510132
+      ],
+      "rotation": [
+        1.343903660774231,
+        1.4712576046349568e-07,
+        3.141592502593994
+      ],
+      "width_m": 0.6899999976158142,
+      "isolated_robot": false,
+      "floor_removed": false,
+      "seconds": 2.28,
+      "sha256": "64fe6b7f7224af81e142d790ffe832306624363d473ffb3c077e3073d4671ee7"
+    },
+    "orbit-06": {
+      "camera": "CAM_01_Hero",
+      "location": [
+        -0.5232180953025818,
+        0.6472181081771851,
+        0.6131929159164429
+      ],
+      "rotation": [
+        0.9773846864700317,
+        7.055425754742828e-08,
+        -2.3561947345733643
+      ],
+      "width_m": 0.7149999737739563,
+      "isolated_robot": false,
+      "floor_removed": false,
+      "seconds": 2.01,
+      "sha256": "f519cbbe9f10afd3f4000931d46a108154e23be9523633cc802cca3c62427603"
+    },
+    "orbit-07": {
+      "camera": "CAM_01_Hero",
+      "location": [
+        -0.911370038986206,
+        0.06100000441074371,
+        0.2789510488510132
+      ],
+      "rotation": [
+        1.3439037799835205,
+        -3.298446316080117e-08,
+        -1.5707964897155762
+      ],
+      "width_m": 0.6899999976158142,
+      "isolated_robot": false,
+      "floor_removed": false,
+      "seconds": 2.13,
+      "sha256": "9c93e4b78dc858b4a86f8b816e9b43bc6261e67eee117a80134375351bd5c1af"
+    },
+    "orbit-08": {
+      "camera": "CAM_01_Hero",
+      "location": [
+        -0.5232180953025818,
+        -0.52521812915802,
+        0.6131929159164429
+      ],
+      "rotation": [
+        0.9773845076560974,
+        5.5360818151939384e-08,
+        -0.7853983044624329
+      ],
+      "width_m": 0.7149999737739563,
+      "isolated_robot": false,
+      "floor_removed": false,
+      "seconds": 2.01,
+      "sha256": "684e646f6121a74be5afc4a01ae7a04fefa405ddd25edb7bb931288f00ef8096"
+    },
+    "overhead": {
+      "camera": "CAM_01_Hero",
+      "location": [
+        0.0650000050663948,
+        0.06300000101327896,
+        1.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "width_m": 0.6539999842643738,
+      "isolated_robot": false,
+      "floor_removed": false,
+      "seconds": 2.02,
+      "sha256": "f7f7684328559ac3710a828626866f1c818fff8953706bb47cfa1f1abd09b8a3"
+    },
+    "body-01": {
+      "camera": "CAM_01_Hero",
+      "location": [
+        0.1698535531759262,
+        -1.0932873487472534,
+        0.25391167402267456
+      ],
+      "rotation": [
+        1.3613568544387817,
+        2.7103796540473013e-08,
+        0.1745329648256302
+      ],
+      "width_m": 0.20999999344348907,
+      "isolated_robot": true,
+      "floor_removed": false,
+      "seconds": 1.57,
+      "sha256": "6152d2a0cb1d5b0c7086e1ddf9370ae8005e34f6eac4a3eca97b3597e3f2c8c8"
+    },
+    "body-02": {
+      "camera": "CAM_01_Hero",
+      "location": [
+        0.0382065623998642,
+        0.5397030115127563,
+        0.9817940592765808
+      ],
+      "rotation": [
+        0.45378559827804565,
+        -5.075705544754783e-08,
+        3.054326295852661
+      ],
+      "width_m": 0.20800000429153442,
+      "isolated_robot": true,
+      "floor_removed": false,
+      "seconds": 1.71,
+      "sha256": "e098225218ea97a71f5c78157069fd7eec2319edcce3d0d62adbabf0c300a76b"
+    },
+    "body-03": {
+      "camera": "CAM_01_Hero",
+      "location": [
+        0.0,
+        -0.3850201666355133,
+        -0.9276925921440125
+      ],
+      "rotation": [
+        2.7925267219543457,
+        -0.0,
+        0.0
+      ],
+      "width_m": 0.2240000069141388,
+      "isolated_robot": true,
+      "floor_removed": true,
+      "seconds": 1.64,
+      "sha256": "825015b11fb65b82ecb2b1be2e32f83202f78673f1dfc5e57c8dcd22defc59c7"
+    },
+    "body-04": {
+      "camera": "CAM_01_Hero",
+      "location": [
+        0.18138688802719116,
+        -0.46219775080680847,
+        -0.8943077921867371
+      ],
+      "rotation": [
+        2.7052605152130127,
+        -2.166280310689217e-08,
+        0.1745329648256302
+      ],
+      "width_m": 0.2370000034570694,
+      "isolated_robot": true,
+      "floor_removed": true,
+      "seconds": 1.88,
+      "sha256": "04dbf4cef090442b97f3eace5b9244061865a8e2937a622a29a93b5bcb77659c"
+    },
+    "body-05": {
+      "camera": "CAM_01_Hero",
+      "location": [
+        2.9626886463072927e-17,
+        0.32292190194129944,
+        -0.9642957448959351
+      ],
+      "rotation": [
+        -0.24434615671634674,
+        3.141592502593994,
+        1.465105867737293e-07
+      ],
+      "width_m": 0.2669999897480011,
+      "isolated_robot": true,
+      "floor_removed": true,
+      "seconds": 1.61,
+      "sha256": "f26ee2f7955a0ea6c3986e01ebfa35d02673d66477fdab507f9813c2b1c64941"
+    },
+    "lidar-01": {
+      "camera": "CAM_01_Hero",
+      "location": [
+        0.0,
+        -0.9602680206298828,
+        0.23917311429977417
+      ],
+      "rotation": [
+        1.4311699867248535,
+        -0.0,
+        0.0
+      ],
+      "width_m": 0.10599999874830246,
+      "isolated_robot": true,
+      "floor_removed": false,
+      "seconds": 1.98,
+      "sha256": "28c3d2928f325192c90a95544529ebfba89a619415ff2bf70a7350363c82be84"
+    },
+    "lidar-02": {
+      "camera": "CAM_01_Hero",
+      "location": [
+        0.8824171423912048,
+        -0.2064429670572281,
+        0.5067366361618042
+      ],
+      "rotation": [
+        1.1519173383712769,
+        2.7407995872863467e-08,
+        1.3089970350265503
+      ],
+      "width_m": 0.10599999874830246,
+      "isolated_robot": true,
+      "floor_removed": false,
+      "seconds": 1.53,
+      "sha256": "ee281221ebe4a0e0f4db0b7ca49fa0131cf440963423d03430fc40755fe16ae7"
+    },
+    "lidar-03": {
+      "camera": "CAM_01_Hero",
+      "location": [
+        0.4393850564956665,
+        0.6575068235397339,
+        0.7427876591682434
+      ],
+      "rotation": [
+        0.8726648092269897,
+        -2.4952990784754547e-08,
+        2.5307273864746094
+      ],
+      "width_m": 0.10599999874830246,
+      "isolated_robot": true,
+      "floor_removed": false,
+      "seconds": 1.63,
+      "sha256": "c07f6debe21bda24f4b8b39ca43af9b671739e47f535b01832366cf30d11afdb"
+    },
+    "lidar-04": {
+      "camera": "CAM_01_Hero",
+      "location": [
+        -0.5485138893127441,
+        0.8133590221405029,
+        0.39237168431282043
+      ],
+      "rotation": [
+        1.2740905284881592,
+        -5.838144900849329e-08,
+        -2.5307276248931885
+      ],
+      "width_m": 0.10599999874830246,
+      "isolated_robot": true,
+      "floor_removed": false,
+      "seconds": 1.86,
+      "sha256": "f312f76f072ac921ebd2e3cfba872b09ec72d08aced1a84ae3537b04d706590c"
+    },
+    "lidar-05": {
+      "camera": "CAM_01_Hero",
+      "location": [
+        -0.4114551246166229,
+        -0.16186466813087463,
+        0.9910065531730652
+      ],
+      "rotation": [
+        0.4712388813495636,
+        4.31472528816812e-08,
+        -1.134464144706726
+      ],
+      "width_m": 0.10599999874830246,
+      "isolated_robot": true,
+      "floor_removed": false,
+      "seconds": 1.91,
+      "sha256": "c63dac9f9fcbd7fb2af7056129aa9ccc9c36017cdba59adb2f35d45224c77d16"
+    },
+    "dock-01": {
+      "camera": "CAM_01_Hero",
+      "location": [
+        0.23000000417232513,
+        -0.7790565490722656,
+        0.37001699209213257
+      ],
+      "rotation": [
+        1.2566370964050293,
+        -0.0,
+        0.0
+      ],
+      "width_m": 0.23399999737739563,
+      "isolated_robot": false,
+      "floor_removed": false,
+      "seconds": 2.19,
+      "sha256": "9171837ba4f23448614399eb640cf691ebaeca117ce8806959b5f614b7e97f60"
+    },
+    "dock-02": {
+      "camera": "CAM_01_Hero",
+      "location": [
+        0.9035179615020752,
+        -0.1420665830373764,
+        0.7201306223869324
+      ],
+      "rotation": [
+        0.8377582430839539,
+        -1.436200847138025e-07,
+        1.134464144706726
+      ],
+      "width_m": 0.2590000033378601,
+      "isolated_robot": false,
+      "floor_removed": false,
+      "seconds": 2.25,
+      "sha256": "de7575c0355e929eb6f7afee9660cf761ced55464b94c603c6529911df7496da"
+    },
+    "dock-03": {
+      "camera": "CAM_01_Hero",
+      "location": [
+        0.8630222678184509,
+        0.9594064950942993,
+        0.24164818227291107
+      ],
+      "rotation": [
+        1.3962637186050415,
+        -3.0558851449313806e-08,
+        2.4434609413146973
+      ],
+      "width_m": 0.24199999868869781,
+      "isolated_robot": false,
+      "floor_removed": false,
+      "seconds": 2.29,
+      "sha256": "43166f5b4bbc0ddfcbd02f27eaef82cc98acc094ee19cb6fa29e408bf451ec8f"
+    },
+    "dock-04": {
+      "camera": "CAM_01_Hero",
+      "location": [
+        0.4227723479270935,
+        -0.719922661781311,
+        0.4086065888404846
+      ],
+      "rotation": [
+        1.186824083328247,
+        -2.798868692366341e-09,
+        0.20943954586982727
+      ],
+      "width_m": 0.12800000607967377,
+      "isolated_robot": false,
+      "floor_removed": false,
+      "seconds": 2.22,
+      "sha256": "aeb4d99cfbeb938e94e2d2c2b6290c4a6d7bcfb79d3e26e431fc959bef608e57"
+    },
+    "dock-05": {
+      "camera": "CAM_01_Hero",
+      "location": [
+        0.033863261342048645,
+        0.6864036917686462,
+        0.911006510257721
+      ],
+      "rotation": [
+        0.4712389409542084,
+        6.281398956531348e-09,
+        -2.862339973449707
+      ],
+      "width_m": 0.2750000059604645,
+      "isolated_robot": false,
+      "floor_removed": false,
+      "seconds": 2.07,
+      "sha256": "85ab380cb020cddf4c56d6ed2f2a79d093411e1c97de6d4725860ff9b5177d8f"
+    }
+  }
+}

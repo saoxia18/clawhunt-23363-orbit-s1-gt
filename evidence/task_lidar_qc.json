@@ -1,0 +1,84 @@
+{
+  "task": "TASK-LIDAR-01",
+  "passed": true,
+  "checks": {
+    "independent_meshes": true,
+    "parent_and_bevel": true,
+    "closed_and_effective": true,
+    "envelope": true,
+    "coaxial_seats": true,
+    "deck_seat": true,
+    "annular_clearance": true,
+    "optical_shader": true,
+    "detail_camera": true,
+    "framing": true,
+    "visibility": true,
+    "actual_png": true,
+    "fresh_render_matches": true
+  },
+  "measurements": {
+    "dimensions_mm": [
+      70.00000029802322,
+      69.99999657273293,
+      23.99999648332596
+    ],
+    "part_sizes_mm": [
+      [
+        70.00000029802322,
+        69.99999657273293,
+        3.9999932050704956
+      ],
+      [
+        69.80000436306,
+        69.80000436306,
+        16.00000262260437
+      ],
+      [
+        68.1999996304512,
+        68.1999959051609,
+        9.000003337860107
+      ],
+      [
+        69.0000131726265,
+        69.0000094473362,
+        3.9999932050704956
+      ]
+    ],
+    "center_offsets_mm": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.862645149230957e-06
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "mount_probes": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "radial_samples": 48,
+    "min_clearance_mm": 2.6997289657592773,
+    "frame_width_fraction": 0.5543612986803055,
+    "camera_first_hits": {
+      "LIDAR_base": 166,
+      "LIDAR_rotating_housing": 260,
+      "LIDAR_optical_window": 342,
+      "LIDAR_topcap": 786
+    },
+    "png_sha256": "66e030c7a48f488e256004a81e9973ad8cd409a22346a0dcd1af58feb5aaca46",
+    "linear_rgb_mae": 0.007075789384543896,
+    "correlation": 0.9975880633778513
+  }
+}
